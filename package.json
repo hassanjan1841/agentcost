@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node api.js && pnpm --filter dashboard dev",
+    "dev": "pnpm --filter dashboard dev",
     "dev:sdk": "pnpm --filter @agentcost/sdk dev",
     "dev:dashboard": "pnpm --filter dashboard dev",
-    "build": "node api.js && pnpm -r build",
+    "build": "pnpm -r build",
     "build:sdk": "pnpm --filter @agentcost/sdk build",
     "build:dashboard": "pnpm --filter dashboard build",
-    "start": "node api.js && pnpm --filter dashboard start",
+    "start": "pnpm --filter dashboard start",
     "test": "pnpm -r test",
     "lint": "pnpm -r lint",
     "type-check": "pnpm -r type-check"
